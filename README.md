@@ -75,6 +75,7 @@ I care about three things in particular: **local-first design**, **English/Arabi
       <h3><a href="https://github.com/AliAl-ojeely/Adhkari">Adhkari</a></h3>
       <p>A bilingual, local-first browser extension for morning and evening adhkar, daily recitation goals, interactive counters, audio reminders, and documented source references. Content review is ongoing.</p>
       <sub><strong>JavaScript &middot; HTML &middot; CSS &middot; Manifest V3</strong></sub>
+      <p><sub><strong>100% AI-generated using ChatGPT Plus.</strong></sub></p>
       <p><a href="https://github.com/AliAl-ojeely/Adhkari">Source &amp; documentation</a> &nbsp; | &nbsp; <a href="https://github.com/AliAl-ojeely/Adhkari/releases">Releases</a></p>
     </td>
     <td width="50%" valign="top">
@@ -82,7 +83,18 @@ I care about three things in particular: **local-first design**, **English/Arabi
       <h3><a href="https://github.com/AliAl-ojeely/Top-or-Bottom">Top or Bottom</a></h3>
       <p>A playful browser extension for jumping to the top or bottom of a page, with animated floating controls, smooth scrolling, customizable placement, and opt-in access to individual websites.</p>
       <sub><strong>JavaScript &middot; HTML &middot; CSS &middot; Manifest V3</strong></sub>
+      <p><sub><strong>100% AI-generated using ChatGPT Plus.</strong></sub></p>
       <p><a href="https://github.com/AliAl-ojeely/Top-or-Bottom">Source &amp; documentation</a> &nbsp; | &nbsp; <a href="https://github.com/AliAl-ojeely/Top-or-Bottom/releases">Releases</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/AliAl-ojeely/PageSnap"><img src="assets/projects/pagesnap.svg" width="50%" alt="PageSnap browser extension project cover" /></a>
+      <h3><a href="https://github.com/AliAl-ojeely/PageSnap">PageSnap</a></h3>
+      <p>A bilingual, local-first browser extension for visible-area and full-page screenshots, image editing, and local export to PNG, JPG, WebP, and PDF.</p>
+      <sub><strong>JavaScript &middot; HTML &middot; CSS &middot; Canvas &middot; Manifest V3</strong></sub>
+      <p><sub><strong>100% AI-generated using ChatGPT Plus.</strong></sub></p>
+      <p><a href="https://github.com/AliAl-ojeely/PageSnap">Source &amp; documentation</a> &nbsp; | &nbsp; <a href="https://github.com/AliAl-ojeely/PageSnap/releases/latest">Download</a></p>
     </td>
   </tr>
 </table>

@@ -88,13 +88,31 @@ I care about three things in particular: **local-first design**, **English/Arabi
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center" valign="top">
-      <a href="https://github.com/AliAl-ojeely/PageSnap"><img src="assets/projects/pagesnap.svg" width="50%" alt="PageSnap browser extension project cover" /></a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AliAl-ojeely/PageSnap"><img src="assets/projects/pagesnap.svg" width="100%" alt="PageSnap browser extension project cover" /></a>
       <h3><a href="https://github.com/AliAl-ojeely/PageSnap">PageSnap</a></h3>
       <p>A bilingual, local-first browser extension for visible-area and full-page screenshots, image editing, and local export to PNG, JPG, WebP, and PDF.</p>
       <sub><strong>JavaScript &middot; HTML &middot; CSS &middot; Canvas &middot; Manifest V3</strong></sub>
       <p><sub><strong>100% AI-generated using ChatGPT Plus.</strong></sub></p>
       <p><a href="https://github.com/AliAl-ojeely/PageSnap">Source &amp; documentation</a> &nbsp; | &nbsp; <a href="https://github.com/AliAl-ojeely/PageSnap/releases/latest">Download</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AliAl-ojeely/TabShelf"><img src="assets/projects/tabshelf.svg" width="100%" alt="TabShelf browser extension project cover" /></a>
+      <h3><a href="https://github.com/AliAl-ojeely/TabShelf">TabShelf</a></h3>
+      <p>A bilingual browser session manager with a warm shelf-inspired interface. Save selected tabs, organize favorites, search saved links, and restore sessions locally.</p>
+      <sub><strong>JavaScript &middot; HTML &middot; CSS &middot; Manifest V3</strong></sub>
+      <p><sub><strong>100% AI-generated using ChatGPT Plus.</strong></sub></p>
+      <p><a href="https://github.com/AliAl-ojeely/TabShelf">Source &amp; documentation</a> &nbsp; | &nbsp; <a href="https://github.com/AliAl-ojeely/TabShelf/releases/latest">Download</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/AliAl-ojeely/QuickNotes"><img src="assets/projects/quicknotes.svg" width="50%" alt="QuickNotes browser extension project cover" /></a>
+      <h3><a href="https://github.com/AliAl-ojeely/QuickNotes">QuickNotes</a></h3>
+      <p>A bilingual local notebook with colored paper notes, checklists, automatic saves, pinning, search, and portable JSON backups.</p>
+      <sub><strong>JavaScript &middot; HTML &middot; CSS &middot; Manifest V3</strong></sub>
+      <p><sub><strong>100% AI-generated using ChatGPT Plus.</strong></sub></p>
+      <p><a href="https://github.com/AliAl-ojeely/QuickNotes">Source &amp; documentation</a> &nbsp; | &nbsp; <a href="https://github.com/AliAl-ojeely/QuickNotes/releases/latest">Download</a></p>
     </td>
   </tr>
 </table>

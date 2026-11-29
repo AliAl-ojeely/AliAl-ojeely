@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="61" viewBox="0 0 286 61" role="img" aria-labelledby="title desc">
+<title id="title">Email Ali</title>
+<desc id="desc">EMAIL - Say hello</desc>
+<rect x="7" y="7" width="276" height="50" rx="11" fill="#25251f" stroke="none" stroke-width="0"/><rect x="3" y="3" width="276" height="50" rx="11" fill="#fffdf5" stroke="#25251f" stroke-width="3"/>
+<rect x="182" y="3" width="97" height="50" rx="11" fill="#d5c5ff" stroke="#25251f" stroke-width="3"/>
+<rect x="184" y="5" width="13" height="46" rx="0" fill="#d5c5ff" stroke="none" stroke-width="0"/>
+<path d="M182 4V52" fill="none" stroke="#25251f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="14" y="19" width="24" height="18" rx="3" fill="none" stroke="#25251f" stroke-width="2.2"/><path d="M15 21L26 30L37 21" fill="none" stroke="#25251f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="34" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="800" fill="#25251f" text-anchor="start">EMAIL</text>
+<text x="230" y="33" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#25251f" text-anchor="middle">Say hello</text>
+</svg>

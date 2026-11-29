@@ -1,4 +1,4 @@
-<!-- GitHub Profile README | Personal brand: Terminal Noir / Mint / Warm Gold -->
+<!-- GitHub Profile README | Personal brand: Cartoon / Cream / Amber / Lavender -->
 <div align="center">
 
 <picture>
@@ -15,10 +15,10 @@
   I build <strong>offline-first applications</strong>, thoughtful interfaces, and tools that make complex workflows feel simple.
 </p>
 
-<a href="https://alial-ojeely.github.io/"><img alt="Portfolio website" src="https://img.shields.io/badge/PORTFOLIO-Explore-7bffc3?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07100d&amp;labelColor=14272a" /></a>
-<a href="https://alial-ojeely.github.io/Arabic-L10-Hub/"><img alt="Arabic L10 Hub website" src="https://img.shields.io/badge/ARABIC_L10_HUB-Visit-e5b76d?style=for-the-badge&amp;logo=react&amp;logoColor=07100d&amp;labelColor=14272a" /></a>
-<a href="https://www.linkedin.com/in/alinasseralojeely/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LINKEDIN-Connect-7bffc3?style=for-the-badge&amp;logo=linkedin&amp;logoColor=07100d&amp;labelColor=14272a" /></a>
-<a href="mailto:alialojeely@gmail.com"><img alt="Email Ali" src="https://img.shields.io/badge/EMAIL-Say_Hello-e5b76d?style=for-the-badge&amp;logo=gmail&amp;logoColor=07100d&amp;labelColor=14272a" /></a>
+<a href="https://alial-ojeely.github.io/"><img alt="Portfolio website" src="assets/links/portfolio.svg" width="23%" /></a>
+<a href="https://alial-ojeely.github.io/Arabic-L10-Hub/"><img alt="Arabic L10 Hub website" src="assets/links/hub.svg" width="23%" /></a>
+<a href="https://www.linkedin.com/in/alinasseralojeely/"><img alt="LinkedIn profile" src="assets/links/linkedin.svg" width="23%" /></a>
+<a href="mailto:alialojeely@gmail.com"><img alt="Email Ali" src="assets/links/email.svg" width="23%" /></a>
 
 </div>
 
